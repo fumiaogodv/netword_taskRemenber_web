@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <title>添加任务</title>
+</head>
+<body>
+    <h1>添加一个新的待办事项</h1>
+    <form method="post">
+        <input type="text" name="content" placeholder="请输入任务内容">
+        <input type="submit" value="添加">
+    </form>
+    <a href="{{ url_for('index') }}">返回首页</a>
+</body>
+</html>

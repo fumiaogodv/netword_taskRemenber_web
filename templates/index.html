@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <title>待办事项</title>
+</head>
+<body>
+    <h1>待办事项列表</h1>
+  <ul>
+    {% for todo in todos %}
+       <li>
+           主键：{{ todo.id }} 数据：{{ todo.content }}
+           <a href="{{ url_for('edit', todo_id=todo.id) }}">编辑此任务</a>
+       </li>
+    {% else %}
+        <li>暂无任务 🎉</li>
+    {% endfor %}
+</ul>
+
+<a href="{{ url_for('add') }}">添加新任务</a>
+<a href="{{ url_for('delete') }}">删除新任务</a>
+</body>
+</html>
